@@ -1,6 +1,6 @@
 {
  "spider": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/fm.jar",
- "wallpaper": "http://饭太硬.top/深色壁纸/api.php",
+ "wallpaper": "http://xn--sss604efuw.top/%E6%B7%B1%E8%89%B2%E5%A3%81%E7%BA%B8/api.php",
  "lives": [
   {
    "group": "redirect",
@@ -17,14 +17,6 @@
    "name": "LIVE",
    "type": 0,
    "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wwb521/live/refs/heads/main/tv.m3u",
-   "playerType": 1,
-   "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
-   "logo": "https://live.fanmingming.com/tv/{name}.png"
-  },
-  {
-   "name": "LIVE_Gather",
-   "type": 0,
-   "url": "https://raw.githubusercontent.com/YanG-1989/m3u/refs/heads/main/Gather.m3u",
    "playerType": 1,
    "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
    "logo": "https://live.fanmingming.com/tv/{name}.png"
@@ -185,16 +177,6 @@
    "quickSearch": 1
   },
   {
-   "key": "csp_xpath_saohuotv",
-   "name": "骚火电影(XP)",
-   "type": 3,
-   "api": "csp_XPath",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 0,
-   "ext": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/ext/saohuo.json"
-  },
-  {
    "key": "csp_xpath_大师兄",
    "name": "大师兄(XPF)",
    "type": 3,
@@ -205,26 +187,6 @@
    "ext": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/ext/dashixong.json"
   },
   {
-   "key": "csp_xpath_555",
-   "name": "555影视",
-   "type": 3,
-   "api": "csp_XPathFilter",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/ext/555.json"
-  },
-  {
-   "key": "csp_xpath_海兔",
-   "name": "海兔",
-   "type": 3,
-   "api": "csp_XPathFilter",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/ext/haitu.json"
-  },
-  {
    "key": "csp_xpath_飞兔",
    "name": "🐰飞兔",
    "type": 3,
@@ -233,24 +195,6 @@
    "quickSearch": 1,
    "filterable": 1,
    "ext": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/ext/feitu.json"
-  },
-  {
-   "key": "csp_xpath_飞兔成人",
-   "name": "🐰飞兔成人",
-   "type": 3,
-   "api": "csp_XPathFilter",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/ext/feitucr.json"
-  },
-  {
-   "key": "本地",
-   "name": "本地存储",
-   "type": 3,
-   "api": "csp_Local",
-   "searchable": 0,
-   "changeable": 0
   },
   {
    "key": "IKUN资源",
@@ -373,17 +317,6 @@
    ]
   },
   {
-   "key": "drpy_js_荐片",
-   "name": "影视 | 荐片[js]",
-   "type": 3,
-   "api": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/ext/drpy2.min.js",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 1,
-   "ext": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/ext/%E8%8D%90%E7%89%87.js",
-   "timeout": 30
-  },
-  {
    "key": "csp_短剧网",
    "name": "短剧网",
    "type": 3,
@@ -424,17 +357,6 @@
    "ext": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/ext/biliych.json"
   },
   {
-   "key": "csp_KungFu404",
-   "name": "阿里｜设置token",
-   "type": 3,
-   "api": "csp_KungFu404",
-   "searchable": 1,
-   "filterable": 0,
-   "changeable": 0,
-   "ext": "http://127.0.0.1:9978/file/tvfan/token.txt",
-   "jar": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/alisz.jar"
-  },
-  {
    "key": "配置中心",
    "name": "阿里｜配置中心",
    "type": 3,
@@ -447,36 +369,6 @@
     "ratio": 1
    },
    "ext": "https://gh-proxy.com/https://github.com/lemonguo121/BoxRes/raw/main/Myuse/lib/PG%E6%8E%A8%E9%80%81.json"
-  },
-  {
-   "key": "PanSou",
-   "name": "🦊盘搜┃搜索",
-   "type": 3,
-   "api": "csp_PanSou",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
-  },
-  {
-   "key": "UpYun",
-   "name": "😻Up搜┃搜索",
-   "type": 3,
-   "api": "csp_UpYun",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
-  },
-  {
-   "key": "PanSearch",
-   "name": "🙀盘Se┃搜索",
-   "type": 3,
-   "api": "csp_PanSearch",
-   "searchable": 1,
-   "quickSearch": 1,
-   "changeable": 0,
-   "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd"
   },
   {
    "key": "黑料",
@@ -583,15 +475,6 @@
    "searchable": 0,
    "quickSearch": 0,
    "filterable": 0
-  },
-  {
-   "key": "push_agent",
-   "name": "🛴┃手机┃推送",
-   "type": 3,
-   "api": "csp_Push",
-   "searchable": 0,
-   "quickSearch": 0,
-   "ext": "http://127.0.0.1:9978/file/tvbox/token.txt+4k|auto|fhd"
   }
  ],
  "doh": [
